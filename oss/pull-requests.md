@@ -18,16 +18,16 @@ does not apply.
   most.
 - **R-06** A finding names the file and the line. Cite the source for a claim about
   behavior.
-- **R-07** Answer an optional finding in one line. Say that you fixed it. If you did not fix
-  it, give the reason.
+- **R-07** A nit is normal feedback. The author fixes it or answers it in one line. If the
+  author does not fix it, the answer gives the reason.
 - **R-08** Reply to a false positive with a reason.
 - **R-09** If you ask for a review, ask for critical feedback and name the topics.
 - **R-10** A comment from a bot points to the result. It does not repeat the result.
 
-## Agent text
+## Footers
 
-- **R-11** Text that an agent writes ends with one footer line. This applies to a PR body, a
-  comment, an issue and a reply. The project layer sets the text of the footer.
+- **R-11** Do not write a footer yourself if your tool adds one. Never add 2 footers. This
+  guide sets no footer text. A project layer sets a footer text only if no tool adds one.
 
 ## Examples
 

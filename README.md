@@ -66,6 +66,12 @@ renamed, [removed.md](removed.md) lists its ID with a note.
 The [vale/](vale/) folder holds the Vale style `STE`. Each push to `main` publishes it as
 `STE.zip` on the release with the tag `latest`. The setup is in [vale/README.md](vale/README.md).
 
+## Owner feedback
+
+When the owner gives feedback on text, update the rules in the same change. Update the guide,
+a Vale rule or both. Keep the rule IDs stable. If a rule goes, add it to
+[removed.md](removed.md).
+
 ## Public text only
 
 This repo is public. Rules and examples are generic. Do not add project names, issue or PR
@@ -74,4 +80,5 @@ patterns.
 
 ## License
 
-The text is under [CC BY 4.0](LICENSE).
+All files in this repo are under [CC BY 4.0](LICENSE). This includes the Vale files and the
+scripts.
