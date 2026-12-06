@@ -39,8 +39,6 @@ jobs:
       - name: Install Vale
         run: bash ci/install-vale.sh
       - name: Lint the guides with STE and ai-tells
-        run: |
-          vale sync
-          git ls-files -z '*.md' | xargs -0 vale
+        run: bash ci/lint-guides.sh
       - name: Test the STE package
         run: bash ci/test-package.sh
