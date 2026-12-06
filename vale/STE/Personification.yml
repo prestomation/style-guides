@@ -1,0 +1,14 @@
+---
+# Rule V-03 in base/base.md. Software does not have human traits.
+# Write what the software does or supports.
+extends: existence
+message: "Personification: '%s'. Software does not do this. State what it does or supports."
+level: error
+ignorecase: true
+tokens:
+  - '\bcarr(?:y|ies|ied|ying)\b'
+  - '\blives? (?:in|on|with|behind)\b'
+  - '\bhands? (?:out|over|back)\b'
+  - '\btravels?\b'
+  - '\bhonou?rs?\b'
+  - '\b(?:the app|the software|the tool|the panel|the card|the integration|the store|the service|the sensor|the server|the system) (?:knows|wants|remembers|cares|learns|feels|thinks|decides|refuses|believes)\b'
