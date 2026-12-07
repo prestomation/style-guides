@@ -31,12 +31,12 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 - **W-08** Name the noun. Do not write `nothing`, `anything` or `something` if a real noun
   fits.
 - **W-09** Say what a thing does. Use a negative only for a real limit.
-- **W-10** A product or platform name takes no article. Write `on Android`, not
-  `on an Android`. Keep the article for a common noun that the name modifies.
+- **W-10** A product or platform name takes no article. Write `Open Firefox`, not
+  `Open the Firefox`. Keep the article for a common noun that the name modifies.
 
   | Wrong | Right | Rule |
   | --- | --- | --- |
-  | `Install the app on an Android.` | `Install the app on Android.` | W-10 |
+  | `Open the Firefox.` | `Open Firefox.` | W-10 |
   | `Open Android app.` | `Open the Android app.` | W-10, S-05 |
 
 ## Sentences
