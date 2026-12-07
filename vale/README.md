@@ -7,6 +7,7 @@ third-party package `ai-tells`, which checks most of the tone rules.
 | --- | --- | --- |
 | [Motivation.yml](STE/Motivation.yml) | V-01 | An opener that gives a reason to care |
 | [Personification.yml](STE/Personification.yml) | V-03 | Software with human traits |
+| [Marketing.yml](STE/Marketing.yml) | U-03 | A marketing verb in UI text |
 
 ## Use the package
 

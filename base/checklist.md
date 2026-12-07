@@ -13,3 +13,7 @@ Answer each question for the text in the commit. Each answer must be yes. The ru
 8. Is each reason one that the maintainer stated? (V-04, V-05)
 9. Is a changelog bullet about what the user gets, with one change in it? (C-01, C-05)
 10. Is the text free of effect, contrast formulas and neat lines? (T-01, T-04, T-06, T-09)
+11. Does each UI element show a state or help the user act, with no developer words? (U-01)
+12. Does a status chip show only an exception, and does a hint add new information? (U-02, U-04)
+13. Is the UI text free of marketing verbs, slogans and emoji? (U-03, U-05)
+14. Is each section label in sentence case? (U-06)
