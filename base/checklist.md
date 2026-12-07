@@ -1,0 +1,15 @@
+# Checklist before a commit
+
+Answer each question for the text in the commit. Each answer must be yes. The rule IDs are in
+[base.md](base.md).
+
+1. Is each word short and common, with one word for one thing? (W-01, W-02)
+2. Is each word plain, with no slang, idiom, contraction or `may`? (W-03, W-04, W-05)
+3. Does each instruction have 20 words or fewer, and each description 25 or fewer? (S-01)
+4. Does each sentence give one idea? (S-02)
+5. Is the voice active if the reader does the action? (V-06)
+6. Does the text state the fact first, and then what it is for? (V-01)
+7. Does the text say what the software does, with no description of the UI? (V-02, V-03)
+8. Is each reason one that the maintainer stated? (V-04, V-05)
+9. Is a changelog bullet about what the user gets, with one change in it? (C-01, C-05)
+10. Is the text free of effect, contrast formulas and neat lines? (T-01, T-04, T-06, T-09)

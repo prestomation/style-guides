@@ -8,7 +8,8 @@ Simplified Technical English. They apply to these types of text:
 - Issue text and replies to outside people.
 - Commit messages and code comments.
 
-Other locales are translations. Rule D-10 in [oss/docs.md](../oss/docs.md) applies to them.
+Other locales are translations. The checklist in [checklist.md](checklist.md) helps before a commit.
+Rule D-10 in [oss/docs.md](../oss/docs.md) applies to them.
 Text in the maintainer's own voice has one exemption, rule Y-03 in
 [oss/replies.md](../oss/replies.md).
 
@@ -30,8 +31,13 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 - **W-08** Name the noun. Do not write `nothing`, `anything` or `something` if a real noun
   fits.
 - **W-09** Say what a thing does. Use a negative only for a real limit.
-- **W-10** A product or platform name takes no article. Write `on Android`, not
-  `on an Android`.
+- **W-10** A product or platform name takes no article. Write `Open Firefox`, not
+  `Open the Firefox`. Keep the article for a common noun that the name modifies.
+
+  | Wrong | Right | Rule |
+  | --- | --- | --- |
+  | `Open the Firefox.` | `Open Firefox.` | W-10 |
+  | `Open Android app.` | `Open the Android app.` | W-10, S-05 |
 
 ## Sentences
 
@@ -39,7 +45,8 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 - **S-02** Give one instruction or one idea in each sentence.
 - **S-03** Use the simple present tense to describe. Use the imperative to instruct.
 - **S-04** Do not use an `-ing` form as the main verb. Write `before you start the app`, not
-  `before starting the app`.
+  `before starting the app`. An `-ing` form is correct as a noun, such as `synchronizing the
+  tasks takes 2 minutes`.
 - **S-05** Do not omit an article. Do not omit `that` after `make sure`, `confirm` and
   `check`.
 - **S-06** Put a condition before its instruction. Write `If the book is late, the app
@@ -71,11 +78,14 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 
 ## Tone
 
-- **T-01** Do not write for effect. Do not use `simply`, `just` or `note that`.
-- **T-02** In a label or a short line, cut the empty subject and verb. Write
-  `Due every 6 months`, not `It comes due every 6 months`.
+- **T-01** Do not write for effect. Do not use `simply`, `just`, `note that` or `it is important to
+  note`.
+- **T-02** In UI text, help text and a short value line, cut the empty subject and verb.
+  Write `Due every 6 months`, not `It comes due every 6 months`. In documentation, a full
+  sentence is correct if the subject names a real thing.
 - **T-03** Do not tell a story. Do not repeat a point in different words.
-- **T-04** Do not use a contrast formula such as `not X, but Y`. Write Y.
+- **T-04** Do not use a contrast formula. This applies to both forms, `not X, but Y` and
+  `X, not Y`. Write Y.
 - **T-05** Do not use a colon that sets up a reveal.
 - **T-06** Do not use an aphorism or a line that you wrote to sound neat.
 - **T-07** Do not use a dramatic fragment. An example is `No setup. No fuss.`

@@ -33,3 +33,32 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 | `A green dot on the right shows that the task is done.` | `The app marks the task done.` | D-01 |
 | `We first tried a daily sync. Now the sync runs each hour.` | `The sync runs each hour.` | D-03 |
 | `Updated 2025: export now supports CSV.` | `Export supports CSV.` | D-03, D-05 |
+
+## Worked examples
+
+### Help text for a setting
+
+The context is a help text for a setting that picks the urgency of a notification. On
+Android, a notification channel gets its importance when Android creates the channel.
+Android never changes the importance later.
+
+Before:
+
+```text
+An Android channel keeps the settings it was created with, so give the channel a new name to
+change it.
+```
+
+After:
+
+```text
+Android does not change a channel after it creates the channel. To change the urgency, give
+the channel a new name.
+```
+
+Rules that the After text shows:
+
+- The After text has 2 sentences. Each sentence gives one idea. (S-02)
+- The software does not `keep` anything. The After text says what Android does. (V-03)
+- The instruction is an imperative sentence of its own. (S-03)
+- In the Before text, `so` joined a fact to an instruction. The After text splits them.

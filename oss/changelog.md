@@ -12,7 +12,8 @@ These rules apply to each entry in a changelog and in release notes. The base ru
   noun.
 - **C-04** Make the lead complete without the rest of the bullet. A tool can quote it alone.
 - **C-05** Say what the user gets. Do not describe the mechanism or list each new field.
-  Put that detail in the user docs or the PR body.
+  Put that detail in the user docs or the PR body. If a cut would lose a real fact, write 2
+  bullets with one change in each. Do not cut the fact.
 - **C-06** Describe only the behavior that a user can see. Do not name internal parts.
 - **C-07** Do not write an entry for a change that only developers see, such as CI or
   agent rules.
