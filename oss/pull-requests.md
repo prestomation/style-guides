@@ -34,6 +34,6 @@ does not apply.
 | Before | After | Rules |
 | --- | --- | --- |
 | `Fixed some stuff` | `Fix the due date of a snoozed task` | R-01 |
-| `First I tried a cache, but it failed, so now...` | `The list loads from the store.` | R-02 |
-| `Maybe rename this?` | `nit: rename load to load_books. It matches the other names.` | R-05 |
+| `A cache was slow, so I used a database.` | `The list loads from the database.` | R-02 |
+| `Maybe rename this?` | `nit: store.py line 12. Rename load to load_books.` | R-05, R-06 |
 | `Good catch! I have now gone ahead and fixed this.` | `Fixed.` | R-07 |
