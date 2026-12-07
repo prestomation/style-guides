@@ -20,5 +20,5 @@ A project layer can ban or permit replies on an issue. This guide sets how a rep
 
 | Before | After | Rules |
 | --- | --- | --- |
-| `Great question! We will definitely ship this next week.` | `The fix is merged.` | Y-02, Y-04 |
+| `Great question! CSV import ships next week.` | `The app does not import CSV.` | Y-02, Y-04 |
 | `This might be related to some config thing on your side?` | `Send the log from the app.` | Y-01 |
