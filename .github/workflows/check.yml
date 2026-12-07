@@ -1,0 +1,44 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  public-safe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Scan for private and internal text
+        env:
+          # One private name on each line. A fork PR does not get this secret.
+          PUBLIC_SAFE_EXTRA: ${{ secrets.PUBLIC_SAFE_EXTRA }}
+        run: bash ci/public-safe.sh
+
+  line-cap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the Markdown line length
+        run: bash ci/line-cap.sh
+
+  vale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Vale
+        run: bash ci/install-vale.sh
+      - name: Lint the guides with STE and ai-tells
+        run: bash ci/lint-guides.sh
+      - name: Test the STE package
+        run: bash ci/test-package.sh

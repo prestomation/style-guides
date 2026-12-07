@@ -1,0 +1,12 @@
+---
+# Rule V-01 in base/base.md. Do not open with a reason to care.
+# Start with the fact, such as "The app supports ...".
+extends: existence
+message: "Motivational opener: '%s'. Start with the fact, not the reason to care."
+level: error
+ignorecase: true
+tokens:
+  - '\beasy to (?:forget|ignore|miss|lose)\b'
+  - '\bnobody (?:can|wants|sees|checks)\b'
+  - '\bthe point\b'
+  - '\bwhich is what it needed\b'

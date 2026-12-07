@@ -1,0 +1,61 @@
+name: Vale package
+
+# Each push to main publishes vale/STE as STE.zip on the rolling release "latest".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: vale-package
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Vale
+        run: bash ci/install-vale.sh
+      - name: Test the STE package
+        run: bash ci/test-package.sh
+
+  release:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build STE.zip
+        run: OUT="$RUNNER_TEMP/STE.zip" bash ci/build-package.sh
+      - name: Move the tag latest to this commit
+        run: |
+          if gh api "repos/$GH_REPO/git/ref/tags/latest" > /dev/null 2>&1; then
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/latest" \
+              -f sha="$GITHUB_SHA" -F force=true > /dev/null
+          else
+            gh api -X POST "repos/$GH_REPO/git/refs" \
+              -f ref=refs/tags/latest -f sha="$GITHUB_SHA" > /dev/null
+          fi
+      - name: Publish STE.zip on the release latest
+        run: |
+          notes="The Vale style STE, built from commit $GITHUB_SHA."
+          if gh release view latest > /dev/null 2>&1; then
+            gh release edit latest --notes "$notes"
+          else
+            gh release create latest --title "STE Vale package" --notes "$notes" --latest
+          fi
+          gh release upload latest "$RUNNER_TEMP/STE.zip" --clobber
