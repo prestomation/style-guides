@@ -32,8 +32,12 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
   fits.
 - **W-09** Say what a thing does. Use a negative only for a real limit.
 - **W-10** A product or platform name takes no article. Write `on Android`, not
-  `on an Android`. Keep the article for a common noun that the name modifies. Write `An Android
-  channel keeps its settings`.
+  `on an Android`. Keep the article for a common noun that the name modifies.
+
+  | Wrong | Right | Rule |
+  | --- | --- | --- |
+  | `Install the app on an Android.` | `Install the app on Android.` | W-10 |
+  | `Open Android app.` | `Open the Android app.` | W-10, S-05 |
 
 ## Sentences
 
