@@ -30,7 +30,7 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 
 | Before | After | Rules |
 | --- | --- | --- |
-| `A green dot on the right shows that the task is done.` | `The app marks the task done.` | D-01 |
+| `A green dot shows the task is done.` | `Mark a task done. The app stops its reminders.` | D-01 |
 | `We first tried a daily sync. Now the sync runs each hour.` | `The sync runs each hour.` | D-03 |
 | `Updated 2025: export now supports CSV.` | `Export supports CSV.` | D-03, D-05 |
 

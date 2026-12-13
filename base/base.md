@@ -100,4 +100,4 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 | `Simply tap Save, and you're done!` | `Select Save.` | T-01, W-04 |
 | `The app knows when a book is late.` | `The app marks a book as late on its due date.` | V-03 |
 | `Starting the sync may take a while.` | `The first sync can take 2 minutes.` | S-04, W-05 |
-| `Not a reminder, but a schedule.` | `A task has a schedule.` | T-04 |
+| `Not a list, but a plan for each day.` | `The app shows the tasks due each day.` | T-04, W-09 |
