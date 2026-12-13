@@ -1,0 +1,13 @@
+---
+# Rule U-03 in oss/ui-text.md. Do not use a marketing verb in a tool.
+# Say what the tool does, such as "Assign bugs and track progress".
+extends: existence
+message: "Marketing word: '%s'. Say what the tool does."
+level: warning
+ignorecase: true
+tokens:
+  - '\belevat(?:e|es|ed|ing)\b'
+  - '\bsupercharg(?:e|es|ed|ing)\b'
+  - '\bunleash(?:es|ed|ing)?\b'
+  - '\bempower(?:s|ed|ing)?\b'
+  - '\bseamless(?:ly)?\b'

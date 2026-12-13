@@ -13,8 +13,8 @@ The rules do not cover code, tests, CI or process.
 | L2 project layer | In each project repo | One project only. |
 
 The L1 files are [docs.md](oss/docs.md), [changelog.md](oss/changelog.md),
-[pull-requests.md](oss/pull-requests.md), [issues.md](oss/issues.md) and
-[replies.md](oss/replies.md).
+[pull-requests.md](oss/pull-requests.md), [issues.md](oss/issues.md),
+[replies.md](oss/replies.md) and [ui-text.md](oss/ui-text.md).
 
 ## Refer to this repo
 
@@ -60,6 +60,7 @@ renamed, [removed.md](removed.md) lists its ID with a note.
 | P | Paragraphs | R | PR text and review comments |
 | V | Voice | I | Issues |
 | T | Tone | Y | Replies to outside people |
+| U | UI text | | |
 
 ## Vale
 

@@ -24,8 +24,10 @@ INI
 vale sync
 test -f styles/STE/Motivation.yml
 test -f styles/STE/Personification.yml
+test -f styles/STE/Marketing.yml
 
 echo "The app knows the due date of each book." > bad.md
+echo "Supercharge your team with seamless tasks." > market.md
 echo "The app stores the due date of each book." > good.md
 cp bad.md off.md
 
@@ -34,6 +36,9 @@ if vale --output=line bad.md > bad.out; then
 fi
 cat bad.out
 grep -q "STE.Personification" bad.out
+vale --output=line market.md > market.out || true
+cat market.out
+grep -q "STE.Marketing" market.out
 vale good.md
 vale off.md
 echo "PASS: the STE package installs and lints."
