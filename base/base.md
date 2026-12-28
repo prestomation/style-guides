@@ -39,6 +39,13 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
   | `Open the Firefox.` | `Open Firefox.` | W-10 |
   | `Open Android app.` | `Open the Android app.` | W-10, S-05 |
 
+- **W-11** Do not use a term that the text has not explained, such as `a tie`. Say what happens
+  to the people that a setting affects.
+  - Before: `The order of the list is the order of the turns, and it decides a tie. If you add
+    a person, the count of completions starts again for each person.`
+  - After: `If 2 people have done the task the same number of times, it goes to whichever of
+    them comes next in the list. If you add someone to the list, everyone starts again from 0.`
+
 ## Sentences
 
 - **S-01** Write 20 words or fewer in an instruction, and 25 words or fewer in a description.
@@ -75,7 +82,8 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 
 - **V-01** State the fact first. Then say what it is for. Do not open with a problem or a
   scene.
-- **V-02** Write about the software and the settings, not about people.
+- **V-02** Write about the software and the settings, not about people. If a setting affects
+  people, W-11 applies.
 - **V-03** Do not give human traits to software. It does not `know`, `want` or `remember`.
   Write what it does, such as `stores` or `reads`.
 - **V-04** Give a reason only if the maintainer stated it. Do not invent a reason.
