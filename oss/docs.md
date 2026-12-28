@@ -55,13 +55,12 @@ change it.
 After:
 
 ```text
-Android does not change a channel after it creates the channel. To change the urgency, give
-the channel a new name.
+To change the urgency, give the channel a new name.
 ```
 
 Rules that the After text shows:
 
-- The After text has 2 sentences. Each sentence gives one idea. (S-02)
-- The software does not `keep` anything. The After text says what Android does. (V-03)
-- The instruction is an imperative sentence of its own. (S-03)
-- In the Before text, `so` joined a fact to an instruction. The After text splits them.
+- The After text has 1 sentence, and the sentence gives one idea. (D-08, S-02)
+- The sentence is an imperative with the purpose first. (S-03, S-06)
+- The After text holds only what the user needs. The user guide says that Android does not
+  change a channel after it creates the channel. (D-12)

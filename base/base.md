@@ -39,12 +39,12 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
   | `Open the Firefox.` | `Open Firefox.` | W-10 |
   | `Open Android app.` | `Open the Android app.` | W-10, S-05 |
 
-- **W-11** Do not use a term that the text has not explained, such as `a tie`. Say what happens
-  to the people that a setting affects.
+- **W-11** Do not use a term that the text has not explained, such as `a tie`. Say what happens.
   - Before: `The order of the list is the order of the turns, and it decides a tie. If you add
     a person, the count of completions starts again for each person.`
   - After: `If 2 people have done the task the same number of times, it goes to whichever of
-    them comes next in the list. If you add someone to the list, everyone starts again from 0.`
+    them comes next in the list. When a new person is added to the rotation, all completion
+    counts are reset.`
 
 ## Sentences
 
@@ -57,11 +57,13 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 - **S-05** Do not omit an article. Do not omit `that` after `make sure`, `confirm` and
   `check`.
 - **S-06** Put a condition before its instruction or its result. Write `If the book is late,
-  the app sends a notice`. Start with `If`, then give the result for the thing that the
-  reader cares about. Do not make a noun of an action, such as `a skip` or `a save`, the
-  subject of a result.
+  the app sends a notice`. Start with `If` for a condition or `When` for an event. Then
+  give the result for the thing that the reader cares about. Do not make a noun of an action,
+  such as `a skip` or `a save`, the subject of a result.
   - Before: `A skip does not change the person`
   - After: `If a task is skipped, the assigned user does not rotate`
+  - After, for an event: `When a new person is added to the rotation, all completion counts are
+    reset.`
 
   The name of a process is a correct subject for a fact about that process, such as
   `The sync runs each hour`.
@@ -82,15 +84,15 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 
 - **V-01** State the fact first. Then say what it is for. Do not open with a problem or a
   scene.
-- **V-02** Write about the software and the settings, not about people. If a setting affects
-  people, W-11 applies.
+- **V-02** Write about the software and the settings, not about people. Text about the
+  effect of a setting can name people, as in W-11.
 - **V-03** Do not give human traits to software. It does not `know`, `want` or `remember`.
   Write what it does, such as `stores` or `reads`.
 - **V-04** Give a reason only if the maintainer stated it. Do not invent a reason.
 - **V-05** Do not invent a context that the software does not have.
 - **V-06** Use the active voice if the reader does the action. The passive voice is correct
-  if the actor is obvious or is the software. It is also correct in a condition if the actor
-  does not matter, such as `If a task is skipped`.
+  if the actor is obvious or is the software. It is also correct after `If` or `When` if the
+  actor does not matter, such as `If a task is skipped`.
 
 ## Tone
 
