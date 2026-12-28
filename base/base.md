@@ -49,8 +49,15 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
   tasks takes 2 minutes`.
 - **S-05** Do not omit an article. Do not omit `that` after `make sure`, `confirm` and
   `check`.
-- **S-06** Put a condition before its instruction. Write `If the book is late, the app
-  sends a notice`.
+- **S-06** Put a condition before its instruction or its result. Write `If the book is late,
+  the app sends a notice`. Start with `If`, then give the result for the thing that the
+  reader cares about. Do not make a noun of an action, such as `a skip` or `a save`, the
+  subject of a result.
+  - Before: `A skip does not change the person`
+  - After: `If a task is skipped, the assigned user does not rotate`
+
+  The name of a process is a correct subject for a fact about that process, such as
+  `The sync runs each hour`.
 - **S-07** Do not use parentheses for a second thought. Write a new sentence, or remove it.
 - **S-08** Do not use an em dash, a semicolon in prose, or a rhetorical question.
 
@@ -74,7 +81,8 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
 - **V-04** Give a reason only if the maintainer stated it. Do not invent a reason.
 - **V-05** Do not invent a context that the software does not have.
 - **V-06** Use the active voice if the reader does the action. The passive voice is correct
-  if the actor is obvious or is the software.
+  if the actor is obvious or is the software. It is also correct in a condition if the actor
+  does not matter, such as `If a task is skipped`.
 
 ## Tone
 

@@ -17,3 +17,4 @@ Answer each question for the text in the commit. Each answer must be yes. The ru
 12. Does a status chip show only an exception, and does a hint add new information? (U-02, U-04)
 13. Is the UI text free of marketing verbs, slogans and emoji? (U-03, U-05)
 14. Is each section label in sentence case? (U-06)
+15. Does each help text say only what a user needs to fill in the field? (D-12)

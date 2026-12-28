@@ -25,6 +25,9 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 - **D-10** Other locales are translations. They do not follow the base rules. Keep their
   keys and placeholders the same as the English source.
 - **D-11** Give each image alt text that says what the image shows.
+- **D-12** In the help text of a form field, write only what a user needs to fill in the
+  field. Put edge cases and side effects in the user guide. An example of such a detail is
+  `If a task is skipped, the assigned user does not rotate`.
 
 ## Examples
 
