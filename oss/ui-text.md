@@ -5,7 +5,7 @@ hint. The base rules in [base/base.md](../base/base.md) also apply. The idea is 
 element shows a state or helps the user act. If an element does neither, remove it.
 
 Colour, cards and icon sets are visual choices. Each project sets them in its own frontend
-rules. This guide has no visual rules.
+rules.
 
 ## Rules
 
