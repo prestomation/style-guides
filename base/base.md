@@ -30,7 +30,13 @@ Text in the maintainer's own voice has one exemption, rule Y-03 in
   `the due task list view`.
 - **W-08** Name the noun. Do not write `nothing`, `anything` or `something` if a real noun
   fits.
-- **W-09** Say what a thing does. Use a negative only for a real limit.
+- **W-09** Say what a thing does. Do not write about what the software does not do. In user
+  text, `yet`, `for now` and `in a later version` are a sign of this fault. The 1 exception is
+  a limit that the user meets on the screen and must act on. Write it as an instruction, such
+  as `If your name is missing, link your user to a person in Settings → People`. The result of
+  an event can have a negative, as in S-06.
+  - Before: `Notifications do not use the person yet.`
+  - After: remove the sentence.
 - **W-10** A product or platform name takes no article. Write `Open Firefox`, not
   `Open the Firefox`. Keep the article for a common noun that the name modifies.
 

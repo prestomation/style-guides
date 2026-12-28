@@ -9,7 +9,7 @@ does not apply.
 - **R-01** Write the title as a command or a noun phrase that says what the change does.
 - **R-02** The body says what is true after the merge. Do not tell the story of how you got
   there.
-- **R-03** Use the body layout that the project layer sets. This guide sets no layout.
+- **R-03** Use the body layout that the project layer sets.
 - **R-04** Say what you checked. If you checked nothing, say so.
 
 ## Review comments
@@ -26,8 +26,8 @@ does not apply.
 
 ## Footers
 
-- **R-11** Do not write a footer yourself if your tool adds one. Never add 2 footers. This
-  guide sets no footer text. A project layer sets a footer text only if no tool adds one.
+- **R-11** Do not write a footer yourself if your tool adds one. Never add 2 footers. A
+  project layer sets a footer text only if no tool adds one.
 
 ## Examples
 

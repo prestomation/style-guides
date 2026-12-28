@@ -21,7 +21,7 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 
 - **D-08** Write a UI label in 1 to 4 words. Write a tooltip or a help text in 1 sentence.
 - **D-09** Write a command or service description in 1 or 2 sentences. The first sentence
-  says what it does. The second sentence gives a limit, if there is one.
+  says what it does. The second sentence gives a limit that the user must obey, if there is one.
 - **D-10** Other locales are translations. They do not follow the base rules. Keep their
   keys and placeholders the same as the English source.
 - **D-11** Give each image alt text that says what the image shows.
@@ -43,7 +43,7 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 
 The context is a help text for a setting that picks the urgency of a notification. On
 Android, a notification channel gets its importance when Android creates the channel.
-Android never changes the importance later.
+The importance is set only at that time.
 
 Before:
 
@@ -62,5 +62,5 @@ Rules that the After text shows:
 
 - The After text has 1 sentence, and the sentence gives one idea. (D-08, S-02)
 - The sentence is an imperative with the purpose first. (S-03, S-06)
-- The After text holds only what the user needs. The user guide says that Android does not
-  change a channel after it creates the channel. (D-12)
+- The After text holds only what the user needs. The user guide says that a
+  channel gets its importance when Android creates the channel. (D-12)

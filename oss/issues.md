@@ -16,7 +16,7 @@ These rules apply to issue titles, issue bodies and issue forms. The base rules 
 - **I-06** Labels and help text in an issue form follow the base rules. A label is a noun
   phrase. Do not put a question or thanks in a label.
 
-This guide does not set a rule about comments on an issue. The project layer sets that rule.
+The project layer sets the rule about comments on an issue.
 
 ## Example
 
