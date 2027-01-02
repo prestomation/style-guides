@@ -19,7 +19,8 @@ These rules apply to user docs, the README and user-facing strings. The base rul
 
 ## Strings and images
 
-- **D-08** Write a UI label in 1 to 4 words. Write a tooltip or a help text in 1 sentence.
+- **D-08** Write a UI label in 1 to 4 words. Write a tooltip or a help text in 1 sentence. Rule
+  U-07 in [ui-text.md](ui-text.md) sets the form of a name and a limit of 3 words for it.
 - **D-09** Write a command or service description in 1 or 2 sentences. The first sentence
   says what it does. The second sentence gives a limit that the user must obey, if there is one.
 - **D-10** Other locales are translations. They do not follow the base rules. Keep their
