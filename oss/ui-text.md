@@ -37,6 +37,19 @@ rules.
 - **U-06** Write a section label in sentence case. Do not use uppercase with letter spacing.
   - Before: `ACCOUNT SETTINGS` in capitals with wide letter spacing
   - After: `Account settings`
+- **U-07** Write the name of a field, a section, a switch or a tab as a noun phrase of 1 to 3
+  words that names the thing. Do not write a sentence part, a question or a condition. Put what
+  the item does in the help text. Only a button, a menu command or a confirm dialog starts with
+  a verb.
+  - Before: `Reset or run when done`
+  - After: `Completion action`
+  - Before: `Skip if late`
+  - After: `Automatic skip`
+  - Before: `Sync buy reminders to this list`
+  - After: `Shopping list`
+- **U-08** Use the same name for an item on the screen, in the user guide and in the changelog.
+  - Before: a field `Completion action`, and `the reset option` in the guide
+  - After: `Completion action` in the two places
 
 ## Related rules
 

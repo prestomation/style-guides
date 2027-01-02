@@ -20,3 +20,4 @@ Answer each question for the text in the commit. Each answer must be yes. The ru
 15. Does each help text say only what a user needs to fill in the field? (D-12)
 16. Does the text explain each term that a new user does not know? (W-11)
 17. Does the text leave out what the software does not do? (W-09)
+18. Is each UI name a noun phrase that is the same on the screen and in the docs? (U-07, U-08)
